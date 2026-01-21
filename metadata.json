@@ -1,0 +1,5 @@
+{
+  "name": "Wallaby School Scheduler",
+  "description": "An intelligent workforce management tool for Wallaby school cleaning staff that dynamically redistributes critical tasks when workers are absent.",
+  "requestFramePermissions": []
+}
